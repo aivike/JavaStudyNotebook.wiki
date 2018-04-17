@@ -16,5 +16,9 @@
 ## spring Framework的AOP
 ## spring mvc框架与原理
 ## JDBC数据库连接
-## ## NoSQL数据源连接
+## NoSQL数据源连接
+## 消息队列
+## 异步编程模型
+## 网络编程模型
+
 
