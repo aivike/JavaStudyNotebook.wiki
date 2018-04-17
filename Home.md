@@ -2,6 +2,7 @@
 ## java类的加载机制和原理
 ## java反射原理
 ## java注解原理
+## java代理原理
 ## java集合Collection
 ## java文件NIO
 ## java网络NIO
